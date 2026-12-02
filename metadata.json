@@ -1,0 +1,6 @@
+{
+  "name": "GameTestAgent",
+  "description": "Remote game QA automation agent connecting via WebSocket for screen capture, app launching, and test telemetry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

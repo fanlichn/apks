@@ -1,0 +1,54 @@
+<resources>
+    <string name="app_name">GameTestAgent</string>
+    <string name="app_subtitle">远程游戏自动化测试代理端</string>
+    <string name="screen_resolution_format">屏幕: %1$d × %2$d</string>
+
+    <string name="status_disconnected">未连接</string>
+    <string name="status_connecting">连接中…</string>
+    <string name="status_connected">已连接</string>
+    <string name="status_reconnecting">重连中…</string>
+
+    <string name="section_server_config">服务器与设备配置</string>
+    <string name="hint_server_url">WebSocket 服务器地址</string>
+    <string name="default_server_url">ws://192.168.1.100:8765/ws/agent</string>
+    <string name="hint_device_name">设备自定义名称</string>
+
+    <string name="section_permissions">核心权限引导（点击一键前往授权）</string>
+    <string name="perm_enabled">已开启</string>
+    <string name="perm_disabled">未开启</string>
+
+    <string name="perm_accessibility_title">无障碍服务权限</string>
+    <string name="perm_accessibility_desc">用于全局模拟点击/滑动与监控前台游戏包名</string>
+
+    <string name="perm_overlay_title">悬浮窗权限</string>
+    <string name="perm_overlay_desc">允许在后台状态合法拉起目标游戏 Activity</string>
+
+    <string name="perm_screen_capture_title">屏幕录制截图权限</string>
+    <string name="perm_screen_capture_desc">MediaProjection 授权用于高速截屏回传</string>
+
+    <string name="perm_battery_title">忽略电池优化</string>
+    <string name="perm_battery_desc">防止长时间挂机测试被系统杀后台</string>
+
+    <string name="accessibility_service_label">GameTestAgent 自动化测试服务</string>
+    <string name="accessibility_service_description">用于远程自动化游戏测试，执行全局点击/滑动手势并监控当前前台应用包名以检测游戏是否闪退。</string>
+
+    <string name="btn_connect">连接服务器</string>
+    <string name="btn_disconnect">断开连接</string>
+
+    <string name="section_logs">实时运行日志</string>
+    <string name="btn_clear_logs">清空</string>
+    <string name="logs_placeholder">[系统] GameTestAgent 已就绪，请配置服务器地址并完成上述 4 项权限授权。\n</string>
+
+    <string name="notification_channel_name">GameTestAgent 后台服务</string>
+    <string name="notification_channel_desc">用于维持 WebSocket 测试通道与 MediaProjection 屏幕采集</string>
+    <string name="notification_title">GameTestAgent 运行中</string>
+    <string name="notification_text_connected">已连接测试服务器，等待远程指令</string>
+    <string name="notification_text_connecting">正在连接远程测试服务器…</string>
+    <string name="notification_text_ready">测试代理服务已就绪</string>
+
+    <string name="error_empty_url">请输入有效的 WebSocket 地址 (ws:// 或 wss://)</string>
+    <string name="error_capture_denied">屏幕录制授权已取消</string>
+    <string name="cd_status_icon">状态图标</string>
+    <string name="cd_connect_action">连接或断开服务器</string>
+    <string name="cd_clear_logs">清空运行日志</string>
+</resources>
